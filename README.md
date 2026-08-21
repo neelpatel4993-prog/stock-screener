@@ -1,7 +1,10 @@
 # stock-screener
 
-Standalone E-Paper Financial Desktop Screener using Raspberry Pi Zero 2 W
-This is a low power desktop financial display built with python a Raspberry Pi Zero 2 W, and a Waveshare 2.13" E-Paper display. It fetches live stock market and asset data from REST APIs once every minute, formats it and prints it. 
+Standalone E-Paper Financial Desktop Screener using Raspberry Pi Zero 2 W.
+This is a low power desktop financial display built with python a Raspberry Pi Zero 2 W, and a Waveshare 2.13" E-Paper display. It fetches live stock market and individual asset data from REST APIs once every minute, formats it and prints it. 
+
+## Video
+https://github.com/user-attachments/assets/1f29ade5-aae5-4e96-8f15-ff3792196fff
 
 ## Hardware
 * Microcontroller: Raspberry Pi Zero 2 W
@@ -34,5 +37,3 @@ This is a low power desktop financial display built with python a Raspberry Pi Z
    Launch the script so it stays active continuously without needing an open terminal:
    ```bash
    nohup env PYTHONPATH=. python3 main.py > stock_screener.log 2>&1 &
-
-### Not done yet
